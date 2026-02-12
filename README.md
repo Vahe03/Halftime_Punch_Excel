@@ -75,3 +75,13 @@ These findings support the hypothesis that the halftime break reinforces the psy
 - Working with public datasets responsibly  
 
 ---
+
+## Final Conclusion
+
+The analysis confirms that while goals scored near full time maximize outright wins, 
+goals scored just before halftime provide the strongest guarantee of avoiding defeat.
+
+This suggests that the 15-minute halftime break may reinforce psychological momentum, 
+making teams more resilient in the second half rather than simply more dominant.
+
+The “45th Minute Myth” appears to be less about immediate victory and more about maintaining control.
